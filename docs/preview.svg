@@ -1,33 +1,36 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif">
-  <rect x="0.5" y="0.5" width="1199" height="429" rx="18" fill="#0b1120" stroke="#334155" stroke-width="1"/>
-  <rect x="28" y="28" width="760" height="374" rx="14" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
-  <rect x="28" y="28" width="760" height="40" rx="14" fill="#1e293b"/>
-  <rect x="28" y="54" width="760" height="14" fill="#1e293b"/>
-  <circle cx="52" cy="48" r="6" fill="#ef4444"/><circle cx="72" cy="48" r="6" fill="#f59e0b"/><circle cx="92" cy="48" r="6" fill="#22c55e"/>
-  <text x="408" y="53" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="12.5" fill="#94a3b8" text-anchor="middle">audit_style.py --orig draft.md --strict</text>
-  <text x="54" y="104" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="700" fill="#38bdf8">$ python scripts/audit_style.py rewritten.md --orig draft.md --strict</text>
-  <text x="54" y="133" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#94a3b8"></text>
-  <text x="54" y="162" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="700" fill="#e2e8f0">=== STYLE AUDIT (example-tech-reviewer) ===</text>
-  <text x="54" y="191" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#fb7185">[HARD] Title (Date prefix): 20261222 Tool X 初体验</text>
-  <text x="54" y="220" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#fbbf24">[SOFT] Heading L5 (Nested x.x): 1.1 测试结果</text>
-  <text x="54" y="249" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#fbbf24">[SOFT] Phrase L9 (AI boilerplate): "总的来说"</text>
-  <text x="54" y="278" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="700" fill="#fb7185">[HARD] Numbers not in original: ['7B']   ← 拦截幻觉数字</text>
-  <text x="54" y="307" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#94a3b8"></text>
-  <text x="54" y="336" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#64748b"># After surgical fix + [AUTHOR_SLOT] reservation:</text>
-  <text x="54" y="365" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="700" fill="#34d399">--- RESULT: hard_issues=0, soft_warnings=0 ---</text>
-  <text x="54" y="394" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14.5" font-weight="400" fill="#a78bfa">Prepared blind_out/ | X=AI_REWRITE | Y=PUBLISHED_HUMAN</text>
+  <rect x="0.5" y="0.5" width="1199" height="429" rx="16" fill="#faf9f5" stroke="#e2ddd3" stroke-width="1"/>
+  <rect x="28" y="28" width="760" height="374" rx="12" fill="#ffffff" stroke="#e2ddd3" stroke-width="1.2"/>
+  <rect x="28" y="28" width="760" height="38" rx="12" fill="#f3efe6"/>
+  <rect x="28" y="54" width="760" height="12" fill="#f3efe6"/>
+  <circle cx="52" cy="47" r="5.5" fill="#e11d48" opacity="0.65"/><circle cx="70" cy="47" r="5.5" fill="#d97706" opacity="0.65"/><circle cx="88" cy="47" r="5.5" fill="#16a34a" opacity="0.65"/>
+  <text x="408" y="52" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="12" fill="#57534e" text-anchor="middle">audit_style.py --orig draft.md --strict</text>
+  <text x="52" y="104" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="700" fill="#1d4ed8">$ python scripts/audit_style.py rewritten.md --orig draft.md --strict</text>
+  <text x="52" y="133" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#78716c"></text>
+  <text x="52" y="162" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="700" fill="#1c1917">=== STYLE AUDIT (example-tech-reviewer) ===</text>
+  <text x="52" y="191" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#be123c">[HARD] Title (Date prefix): 20261222 Tool X 初体验</text>
+  <text x="52" y="220" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#b45309">[SOFT] Heading L5 (Nested x.x): 1.1 测试结果</text>
+  <text x="52" y="249" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#b45309">[SOFT] Phrase L9 (AI boilerplate): "总的来说"</text>
+  <text x="52" y="278" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="700" fill="#be123c">[HARD] Numbers not in original: ['7B']  ← 拦截幻觉数字</text>
+  <text x="52" y="307" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#78716c"></text>
+  <text x="52" y="336" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#78716c"># 修正并保留 [AUTHOR_SLOT] 槽位后复跑：</text>
+  <text x="52" y="365" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="700" fill="#15803d">--- RESULT: hard_issues=0, soft_warnings=0 ---</text>
+  <text x="52" y="394" font-family="'JetBrains Mono','Cascadia Code','Consolas','Courier New',monospace" font-size="14" font-weight="400" fill="#6d28d9">Prepared blind_out/ | X=AI_REWRITE | Y=PUBLISHED_HUMAN</text>
   <g transform="translate(812,28)">
-    <rect width="360" height="374" rx="14" fill="#1e293b" stroke="#334155" stroke-width="1.2"/>
-   <text x="26" y="42" font-size="16" font-weight="800" fill="#f1f5f9">防幻觉 &amp; 双盲闭环</text>
-   <rect x="26" y="64" width="308" height="72" rx="10" fill="#0f172a" stroke="#818cf8"/>
-   <text x="42" y="92" font-size="14" font-weight="700" fill="#a5b4fc">Critic A · 风格盲测官</text>
-   <text x="42" y="116" font-size="12.5" fill="#94a3b8">隔离原稿 · 只看改写稿 · 5 维打分</text>
-   <rect x="26" y="152" width="308" height="72" rx="10" fill="#0f172a" stroke="#34d399"/>
-   <text x="42" y="180" font-size="14" font-weight="700" fill="#6ee7b7">Auditor B · 保真审计官</text>
-   <text x="42" y="204" font-size="12.5" fill="#94a3b8">对照原稿 · 核对数字 · L3 零编造</text>
-   <rect x="26" y="240" width="308" height="72" rx="10" fill="#0f172a" stroke="#f472b6"/>
-   <text x="42" y="268" font-size="14" font-weight="700" fill="#f9a8d4">Hold-out A/B 盲测清洗</text>
-   <text x="42" y="292" font-size="12.5" fill="#94a3b8">剥离署名与槽位 · X/Y 随机洗牌</text>
-   <text x="26" y="348" font-size="12.5" font-weight="700" fill="#38bdf8">硬上限 3 轮 · 严禁无限找茬</text>
+    <rect width="360" height="374" rx="12" fill="#ffffff" stroke="#e2ddd3" stroke-width="1.2"/>
+   <text x="26" y="42" font-size="16" font-weight="800" fill="#1c1917">防幻觉 &amp; 双盲闭环</text>
+   <rect x="26" y="64" width="308" height="72" rx="10" fill="#faf9f5" stroke="#d6d3d1"/>
+   <rect x="26" y="64" width="4" height="72" rx="2" fill="#334155"/>
+   <text x="42" y="92" font-size="14" font-weight="700" fill="#1c1917">Critic A · 风格盲测官</text>
+   <text x="42" y="116" font-size="12.5" fill="#57534e">隔离原稿 · 只看改写稿 · 5 维打分</text>
+   <rect x="26" y="152" width="308" height="72" rx="10" fill="#faf9f5" stroke="#d6d3d1"/>
+   <rect x="26" y="152" width="4" height="72" rx="2" fill="#15803d"/>
+   <text x="42" y="180" font-size="14" font-weight="700" fill="#1c1917">Auditor B · 保真审计官</text>
+   <text x="42" y="204" font-size="12.5" fill="#57534e">对照原稿 · 核对数字 · L3 零编造</text>
+   <rect x="26" y="240" width="308" height="72" rx="10" fill="#fff1f2" stroke="#fecdd3"/>
+   <rect x="26" y="240" width="4" height="72" rx="2" fill="#be123c"/>
+   <text x="42" y="268" font-size="14" font-weight="700" fill="#9f1239">Hold-out A/B 盲测清洗</text>
+   <text x="42" y="292" font-size="12.5" fill="#be123c">剥离署名与槽位 · X/Y 随机洗牌</text>
+   <text x="26" y="348" font-size="12.5" font-weight="700" fill="#57534e">硬上限 3 轮 · 严禁无限找茬</text>
   </g>
 </svg>
