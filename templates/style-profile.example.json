@@ -1,0 +1,34 @@
+{
+  "profile_name": "example-tech-reviewer",
+  "slot_prefix": "[AUTHOR_SLOT:",
+  "paragraph_max_chars": 115,
+  "bad_title_patterns": [
+    { "label": "Date prefix", "pattern": "^\\d{4,8}" },
+    { "label": "Internal draft suffix", "pattern": "(?:draft|WIP|test|初稿|测试文档)$" },
+    { "label": "Double em-dash codename", "pattern": "——" }
+  ],
+  "nested_heading_patterns": [
+    { "label": "Case-N numbering", "pattern": "Case\\s*\\d+\\s*[｜|：:]" },
+    { "label": "Nested x.x heading", "pattern": "^\\d+\\.\\d+\\s+" },
+    { "label": "Test parenthetical note", "pattern": "[（(][^）)]*(?:测试|已发布|满意度|内部)[^）)]*[）)]" }
+  ],
+  "forbidden_phrase_patterns": [
+    { "label": "AI boilerplate transition", "pattern": "(?:总的来说|综上所述|值得注意的是|不言而喻|in conclusion|it is worth noting)" },
+    { "label": "Generic wrap-up cliche", "pattern": "(?:最大感受就是|都很值得一试|评论区聊聊|delve into|game-changer)" },
+    { "label": "Debug/work-log leak", "pattern": "(?:先说个背景|第一步结束|报错了|翻车了)" }
+  ],
+  "absolute_words": [
+    "稳赚", "必涨", "完美复刻", "国内首家", "100% guarantee", "guaranteed return"
+  ],
+  "compliance_red_flags": [
+    "推荐买入", "稳赚不赔", "guaranteed profit", "buy signal"
+  ],
+  "fabrication_watchlist": [
+    "my previous startup", "last year in NYC"
+  ],
+  "cut_markers": [
+    "Thanks for reading!",
+    "Subscribe for more",
+    "点击关注下方账号"
+  ]
+}

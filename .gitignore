@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+out/
+blind_out/
+*.local.*
+.DS_Store
+Thumbs.db
