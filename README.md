@@ -1,13 +1,21 @@
+<p align="center">
+  <img src="docs/banner.svg" width="100%" alt="style-distill-kit banner"/>
+</p>
+
 # style-distill-kit（开源通用框架版 / Open-Source Framework Edition）
 
 > **把「草稿 → 成稿」改稿对照蒸馏成可验证、不编造私货的 AI 写作 Agent Skill 通用工程框架**
 >
 > *A domain-agnostic engineering framework for distilling any editor's real voice from paired `(draft -> published)` diffs into a verifiable AI Agent Skill—with L1/L2/L3 slot separation, a JSON-configurable style & fidelity linter, a bounded dual-subagent review loop, and zero-leakage A/B blind evaluation.*
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-green.svg)](scripts/audit_style.py)
-[![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-orange.svg)](SKILL.md)
-[![Edition](https://img.shields.io/badge/Edition-Open--Source%20Framework-teal.svg)](#)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg?style=flat-square)](LICENSE)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-green.svg?style=flat-square)](scripts/audit_style.py)
+[![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-orange.svg?style=flat-square)](SKILL.md)
+[![Edition](https://img.shields.io/badge/Edition-Open--Source%20Framework-teal.svg?style=flat-square)](#)
+
+<p align="center">
+  <img src="docs/preview.svg" width="100%" alt="style-distill-kit audit_style.py preview"/>
+</p>
 
 本仓库是完全脱敏泛化后的**开源通用框架版（Open-Source Framework Edition）**：**不包含任何具体博主语料、私人文章或评测原稿**，只开源经过实践验证的方法论、可配置体检脚本与防泄漏双盲评测工具。
 
